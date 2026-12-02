@@ -2091,10 +2091,17 @@ for (let i = 1; i <= 5; i++) {
 // console.log(output)
 
 //149.using the simple map fumction
-let array = [1,2,3,4,5]
-let newarr = array.map(function(number){
-  return number * 10 + 1
-})
-console.log(newarr)
+// let array = [1,2,3,4,5]
+// let newarr = array.map(function(number){
+//   return number * 10 + 1
+// })
+// console.log(newarr)
 
+//150. filter using the simple
+let numbers = [1,2,3,4,5]
+let result = numbers.filter(function(num)
+                            {
+                              return num%2==0
+                            })
+console.log(result)
 
