@@ -2057,22 +2057,38 @@ for (let i = 1; i <= 5; i++) {
 // }
 
 // 147.Right-Aligned Number Triangle
-let n = 5;
-for (let i = 1; i <= n; i++) {
-    let row = "";
+// let n = 5;
+// for (let i = 1; i <= n; i++) {
+//     let row = "";
 
-    for (let j = 1; j <= n - i; j++) {
-        row += "  ";
-    }
+//     for (let j = 1; j <= n - i; j++) {
+//         row += "  ";
+//     }
 
-    for (let k = 1; k <= i; k++) {
-        row += k + " ";
-    }
+//     for (let k = 1; k <= i; k++) {
+//         row += k + " ";
+//     }
 
-    console.log(row);
+//     console.log(row);
+// }
+
+//148. map using the higher order function
+class Array{
+  map(arr,callback){
+     let newarr = []
+     for(let i=0 ; i<arr.length ; i++){
+       let result = callback(arr[i])
+       newarr.push(result)
+     }
+    return newarr
+  }
 }
-
-
+let numberarr = [1,2,3,4,5]
+let arr1 = new Array()
+let output = arr1.map(numberarr,function(number){
+  return number * 10 + 1
+})
+console.log(output)
 
 
 
