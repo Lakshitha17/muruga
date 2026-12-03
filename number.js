@@ -2165,19 +2165,46 @@ for (let i = 1; i <= 5; i++) {
 // })
 
 //155. forEach usin the class
+// class Array
+// {
+//   forEach(arr,callback)
+//   {
+//     for(let i=0;i<newarr.length;i++)
+//     {
+//       callback(arr[i])
+//     }
+//   }
+// }
+// let newarr = [1,2,3,4,5]
+// let obj = new Array()
+// obj.forEach(newarr,function(number)
+//             {
+//               console.log(number)
+//             })
+
+//156.clusing the map that have 2d array
 class Array
 {
-  forEach(arr,callback)
+  map(arr,callback)
   {
-    for(let i=0;i<newarr.length;i++)
+    let hello = []
+    for(let i=0;i<arr.length;i++)
     {
-      callback(arr[i])
+      let okay =[]
+      for(let j=0;j<arr[i].length;j++)
+      {
+        let result = callback(arr[i][j])
+      okay.push(result)
     }
+      hello.push(okay)
+    }
+    return hello
   }
 }
-let newarr = [1,2,3,4,5]
-let obj = new Array()
-obj.forEach(newarr,function(number)
-            {
-              console.log(number)
-            })
+let newarr = [[1,2,3,4,5],[6,7,8,9,10]]
+let obj1 = new Array()
+let obj = obj1.map(newarr,function(number)
+                    {
+                      return number*10
+                    })
+console.log(obj)
