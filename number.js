@@ -2106,23 +2106,32 @@ for (let i = 1; i <= 5; i++) {
 // console.log(result)
 
 //151.filter using the class
-class Array{
-  filter(arr,callback){
-     let newarr = []
-     for(let i=0 ; i<arr.length ; i++){
-       let result = callback(arr[i])
-       if(result){
-         newarr.push(arr[i])
-       }
+// class Array{
+//   filter(arr,callback){
+//      let newarr = []
+//      for(let i=0 ; i<arr.length ; i++){
+//        let result = callback(arr[i])
+//        if(result){
+//          newarr.push(arr[i])
+//        }
        
-     }
-    return newarr
-  }
-}
-let numberarr = [1,2,3,4,5]
-let arr1 = new Array()
-let output = arr1.filter(numberarr,function(number)
-                      {
-                        return number%2==0  
-                      })
-console.log(output)
+//      }
+//     return newarr
+//   }
+// }
+// let numberarr = [1,2,3,4,5]
+// let arr1 = new Array()
+// let output = arr1.filter(numberarr,function(number)
+//                       {
+//                         return number%2==0  
+//                       })
+// console.log(output)
+
+//152.reduce using simple
+let numbers = [1, 2, 3, 4, 5];
+
+let result = numbers.reduce(function(total, number) {
+    return total + number;
+}, 0);
+
+console.log(result);
