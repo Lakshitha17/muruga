@@ -2128,10 +2128,31 @@ for (let i = 1; i <= 5; i++) {
 // console.log(output)
 
 //152.reduce using simple
+// let numbers = [1, 2, 3, 4, 5];
+// let result = numbers.reduce(function(total, number) {
+//     return total + number;
+// }, 0);
+// console.log(result);
+
+//153. reduce using the class
+class Array {
+    reduce(arr, callback) {
+        let total = 0;
+
+        for (let i = 0; i < arr.length; i++) {
+            total = callback(total, arr[i]);
+        }
+
+        return total;
+    }
+}
+
 let numbers = [1, 2, 3, 4, 5];
 
-let result = numbers.reduce(function(total, number) {
-    return total + number;
-}, 0);
+let obj = new Array();
 
-console.log(result);
+let output = obj.reduce(numbers, function(total, number) {
+    return total + number;
+});
+
+console.log(output);
