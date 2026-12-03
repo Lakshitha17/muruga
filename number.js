@@ -2135,24 +2135,49 @@ for (let i = 1; i <= 5; i++) {
 // console.log(result);
 
 //153. reduce using the class
-class Array {
-    reduce(arr, callback) {
-        let total = 0;
+// class Array {
+//     reduce(arr, callback) {
+//         let total = 0;
 
-        for (let i = 0; i < arr.length; i++) {
-            total = callback(total, arr[i]);
-        }
+//         for (let i = 0; i < arr.length; i++) {
+//             total = callback(total, arr[i]);
+//         }
 
-        return total;
+//         return total;
+//     }
+// }
+
+// let numbers = [1, 2, 3, 4, 5];
+
+// let obj = new Array();
+
+// let output = obj.reduce(numbers, function(total, number) {
+//     return total + number;
+// });
+
+// console.log(output);
+
+//154. forEach
+// let array = [1,2,3,4,5]
+// let hello = array.forEach(function(number)
+// {
+//     console.log(hello)
+// })
+
+//155. forEach usin the class
+class Array
+{
+  forEach(arr,callback)
+  {
+    for(let i=0;i<newarr.length;i++)
+    {
+      callback(arr[i])
     }
+  }
 }
-
-let numbers = [1, 2, 3, 4, 5];
-
-let obj = new Array();
-
-let output = obj.reduce(numbers, function(total, number) {
-    return total + number;
-});
-
-console.log(output);
+let newarr = [1,2,3,4,5]
+let obj = new Array()
+obj.forEach(newarr,function(number)
+            {
+              console.log(number)
+            })
