@@ -2240,26 +2240,44 @@ for (let i = 1; i <= 5; i++) {
 // obj1.cycle()
 
 //158.multivel inheritance
-class Grandfather {
-    house() {
-        console.log("Grandfather has a house");
-    }
-}
+// class Grandfather {
+//     house() {
+//         console.log("Grandfather has a house");
+//     }
+// }
 
-class Father extends Grandfather {
-    car() {
-        console.log("Father has a car");
+// class Father extends Grandfather {
+//     car() {
+//         console.log("Father has a car");
+//     }
+// }
+
+// class Son extends Father {
+//     bike() {
+//         console.log("Son has a bike");
+//     }
+// }
+
+// let obj = new Son();
+
+// obj.house();
+// obj.car();
+// obj.bike();
+
+//159.single inheritance
+class Father {
+    display() {
+        console.log("This is Father class");
     }
 }
 
 class Son extends Father {
-    bike() {
-        console.log("Son has a bike");
+    show() {
+        console.log("This is Son class");
     }
 }
 
 let obj = new Son();
 
-obj.house();
-obj.car();
-obj.bike();
+obj.display();
+obj.show();
