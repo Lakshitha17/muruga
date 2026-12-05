@@ -2210,31 +2210,56 @@ for (let i = 1; i <= 5; i++) {
 // console.log(obj)
 
 //157.inheritancae of hirerachical
-class parent
-{
-  car()
-  {
-    console.log("car is driving")
-  }
-}
-class child extends parent
-{
-  bike()
-  {
-    console.log("bike is start")
-  }
-}
-class grandchild extends parent
-{
-  cycle()
-  {
-    console.log("cycle is puncher")
-  }
-}
-let obj = new child()
-obj.car()
-obj.bike()
+// class parent
+// {
+//   car()
+//   {
+//     console.log("car is driving")
+//   }
+// }
+// class child extends parent
+// {
+//   bike()
+//   {
+//     console.log("bike is start")
+//   }
+// }
+// class grandchild extends parent
+// {
+//   cycle()
+//   {
+//     console.log("cycle is puncher")
+//   }
+// }
+// let obj = new child()
+// obj.car()
+// obj.bike()
 
-let obj1 = new grandchild()
-obj1.car()
-obj1.cycle()
+// let obj1 = new grandchild()
+// obj1.car()
+// obj1.cycle()
+
+//158.multivel inheritance
+class Grandfather {
+    house() {
+        console.log("Grandfather has a house");
+    }
+}
+
+class Father extends Grandfather {
+    car() {
+        console.log("Father has a car");
+    }
+}
+
+class Son extends Father {
+    bike() {
+        console.log("Son has a bike");
+    }
+}
+
+let obj = new Son();
+
+obj.house();
+obj.car();
+obj.bike();
