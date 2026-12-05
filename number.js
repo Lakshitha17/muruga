@@ -2183,28 +2183,58 @@ for (let i = 1; i <= 5; i++) {
 //             })
 
 //156.clusing the map that have 2d array
-class Array
+// class Array
+// {
+//   map(arr,callback)
+//   {
+//     let hello = []
+//     for(let i=0;i<arr.length;i++)
+//     {
+//       let okay =[]
+//       for(let j=0;j<arr[i].length;j++)
+//       {
+//         let result = callback(arr[i][j])
+//       okay.push(result)
+//     }
+//       hello.push(okay)
+//     }
+//     return hello
+//   }
+// }
+// let newarr = [[1,2,3,4,5],[6,7,8,9,10]]
+// let obj1 = new Array()
+// let obj = obj1.map(newarr,function(number)
+//                     {
+//                       return number*10
+//                     })
+// console.log(obj)
+
+//157.inheritancae of hirerachical
+class parent
 {
-  map(arr,callback)
+  car()
   {
-    let hello = []
-    for(let i=0;i<arr.length;i++)
-    {
-      let okay =[]
-      for(let j=0;j<arr[i].length;j++)
-      {
-        let result = callback(arr[i][j])
-      okay.push(result)
-    }
-      hello.push(okay)
-    }
-    return hello
+    console.log("car is driving")
   }
 }
-let newarr = [[1,2,3,4,5],[6,7,8,9,10]]
-let obj1 = new Array()
-let obj = obj1.map(newarr,function(number)
-                    {
-                      return number*10
-                    })
-console.log(obj)
+class child extends parent
+{
+  bike()
+  {
+    console.log("bike is start")
+  }
+}
+class grandchild extends parent
+{
+  cycle()
+  {
+    console.log("cycle is puncher")
+  }
+}
+let obj = new child()
+obj.car()
+obj.bike()
+
+let obj1 = new grandchild()
+obj1.car()
+obj1.cycle()
