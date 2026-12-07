@@ -2265,19 +2265,43 @@ for (let i = 1; i <= 5; i++) {
 // obj.bike();
 
 //159.single inheritance
-class Father {
-    display() {
-        console.log("This is Father class");
+// class Father {
+//     display() {
+//         console.log("This is Father class");
+//     }
+// }
+
+// class Son extends Father {
+//     show() {
+//         console.log("This is Son class");
+//     }
+// }
+
+// let obj = new Son();
+
+// obj.display();
+// obj.show();
+
+//160.multiple inheritance
+class A {
+    methodA() {
+        console.log("Class A");
     }
 }
 
-class Son extends Father {
-    show() {
-        console.log("This is Son class");
+class B {
+    methodB() {
+        console.log("Class B");
     }
 }
 
-let obj = new Son();
+class C {
+    constructor() {
+        this.a = new A();
+        this.b = new B();
+    }
+}
 
-obj.display();
-obj.show();
+let obj = new C();
+obj.a.methodA();
+obj.b.methodB();
