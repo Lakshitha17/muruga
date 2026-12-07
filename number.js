@@ -2307,17 +2307,33 @@ for (let i = 1; i <= 5; i++) {
 // obj.b.methodB();
 
 //161.method overloading or compile time polymorphisim
-class Appa
-{
-  method(a,b,c)
-  {
-    console.log("Add:",a+b+c)
-  }
-  method(a,b)
-  {
-    console.log("sub:",a-b)
-  }
+// class Appa
+// {
+//   method(a,b,c)
+//   {
+//     console.log("Add:",a+b+c)
+//   }
+//   method(a,b)
+//   {
+//     console.log("sub:",a-b)
+//   }
+// }
+// let obj = new Appa()
+// obj.method(10,20,30)
+// obj.method(20,10)
+
+//162.method overriding or runtime polymorphism
+class Appa {
+    method() {
+        console.log("This is Parent class")
+    }
 }
-let obj = new Appa()
-obj.method(10,20,30)
-obj.method(20,10)
+
+class Paiyan extends Appa {
+    method() {
+        console.log("This is Child class")
+    }
+}
+
+let obj = new Paiyan()
+obj.method()
