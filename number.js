@@ -2283,28 +2283,28 @@ for (let i = 1; i <= 5; i++) {
 // obj.show();
 
 //160.multiple inheritance
-// class A {
-//     methodA() {
-//         console.log("Class A");
-//     }
-// }
+class A {
+    methodA() {
+        console.log("Class A");
+    }
+}
 
-// class B {
-//     methodB() {
-//         console.log("Class B");
-//     }
-// }
+class B {
+    methodB() {
+        console.log("Class B");
+    }
+}
 
-// class C {
-//     constructor() {
-//         this.a = new A();
-//         this.b = new B();
-//     }
-// }
+class C {
+    constructor() {
+        this.a = new A();
+        this.b = new B();
+    }
+}
 
-// let obj = new C();
-// obj.a.methodA();
-// obj.b.methodB();
+let obj = new C();
+obj.a.methodA();
+obj.b.methodB();
 
 //161.method overloading or compile time polymorphisim
 // class Appa
@@ -2323,17 +2323,17 @@ for (let i = 1; i <= 5; i++) {
 // obj.method(20,10)
 
 //162.method overriding or runtime polymorphism
-class Appa {
-    method() {
-        console.log("This is Parent class")
-    }
-}
+// class Appa {
+//     method() {
+//         console.log("This is Parent class")
+//     }
+// }
 
-class Paiyan extends Appa {
-    method() {
-        console.log("This is Child class")
-    }
-}
+// class Paiyan extends Appa {
+//     method() {
+//         console.log("This is Child class")
+//     }
+// }
 
-let obj = new Paiyan()
-obj.method()
+// let obj = new Paiyan()
+// obj.method()
