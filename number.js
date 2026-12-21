@@ -2355,7 +2355,18 @@ for (let i = 1; i <= 5; i++) {
 // }
 
 //164.number based program
-let n = 1234;
+// let n = 1234;
+// let rev = 0;
+// while (n > 0) {
+//     let digit = n % 10;
+//     rev = rev * 10 + digit;
+//     n = Math.floor(n / 10);
+// }
+// console.log(rev);
+
+//165.palindrome
+let n = 121;
+let temp = n;
 let rev = 0;
 
 while (n > 0) {
@@ -2364,4 +2375,8 @@ while (n > 0) {
     n = Math.floor(n / 10);
 }
 
-console.log(rev);
+if (temp == rev) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
