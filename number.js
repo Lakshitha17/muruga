@@ -2323,17 +2323,45 @@ for (let i = 1; i <= 5; i++) {
 // obj.method(20,10)
 
 //162.method overriding or runtime polymorphism
-class Appa {
-    method() {
-        console.log("This is Parent class")
-    }
+// class Appa {
+//     method() {
+//         console.log("This is Parent class")
+//     }
+// }
+
+// class Paiyan extends Appa {
+//     method() {
+//         console.log("This is Child class")
+//     }
+// }
+
+// let obj = new Paiyan()
+// obj.method()
+
+//163.prime number or not
+// let n = 7;
+// let count = 0;
+
+// for (let i = 1; i <= n; i++) {
+//     if (n % i == 0) {
+//         count++;
+//     }
+// }
+
+// if (count == 2) {
+//     console.log("Prime");
+// } else {
+//     console.log("Not Prime");
+// }
+
+//164.number based program
+let n = 1234;
+let rev = 0;
+
+while (n > 0) {
+    let digit = n % 10;
+    rev = rev * 10 + digit;
+    n = Math.floor(n / 10);
 }
 
-class Paiyan extends Appa {
-    method() {
-        console.log("This is Child class")
-    }
-}
-
-let obj = new Paiyan()
-obj.method()
+console.log(rev);
