@@ -2339,30 +2339,30 @@ for (let i = 1; i <= 5; i++) {
 // obj.method()
 
 //163.prime number or not
-let n = 7;
-let count = 0;
+// let n = 7;
+// let count = 0;
 
-for (let i = 1; i <= n; i++) {
-    if (n % i == 0) {
-        count++;
-    }
-}
+// for (let i = 1; i <= n; i++) {
+//     if (n % i == 0) {
+//         count++;
+//     }
+// }
 
-if (count == 2) {
-    console.log("Prime");
-} else {
-    console.log("Not Prime");
-}
+// if (count == 2) {
+//     console.log("Prime");
+// } else {
+//     console.log("Not Prime");
+// }
 
 //164.number based program
-// let n = 1234;
-// let rev = 0;
-// while (n > 0) {
-//     let digit = n % 10;
-//     rev = rev * 10 + digit;
-//     n = Math.floor(n / 10);
-// }
-// console.log(rev);
+let n = 1234;
+let rev = 0;
+while (n > 0) {
+    let digit = n % 10;
+    rev = rev * 10 + digit;
+    n = Math.floor(n / 10);
+}
+console.log(rev);
 
 //165.palindrome
 // let n = 121;
