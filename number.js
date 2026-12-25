@@ -2394,12 +2394,28 @@ for (let i = 1; i <= 5; i++) {
 
 // console.log("Largest number:", largest)
 
-//167.revesre a string
-let str = "hello";
-let reverse = "";
+// //167.revesre a string
+// let str = "hello";
+// let reverse = "";
 
-for (let i = str.length - 1; i >= 0; i--) {
-    reverse = reverse + str[i];
+// for (let i = str.length - 1; i >= 0; i--) {
+//     reverse = reverse + str[i];
+// }
+
+// console.log(reverse);
+
+//168.prime or not
+let num = 7;
+let count = 0;
+
+for (let i = 1; i <= num; i++) {
+    if (num % i == 0) {
+        count++;
+    }
 }
 
-console.log(reverse);
+if (count == 2) {
+    console.log("Prime Number");
+} else {
+    console.log("Not a Prime Number");
+}
