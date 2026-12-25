@@ -2382,14 +2382,24 @@ for (let i = 1; i <= 5; i++) {
 // }
 
 //166.largest array
-let arr = [10, 25, 5, 40, 15];
+// let arr = [10, 25, 5, 40, 15];
 
-let largest = arr[0];
+// let largest = arr[0];
 
-for (let i = 1; i < arr.length; i++) {
-    if (arr[i] > largest) {
-        largest = arr[i];
-    }
+// for (let i = 1; i < arr.length; i++) {
+//     if (arr[i] > largest) {
+//         largest = arr[i];
+//     }
+// }
+
+// console.log("Largest number:", largest)
+
+//167.revesre a string
+let str = "hello";
+let reverse = "";
+
+for (let i = str.length - 1; i >= 0; i--) {
+    reverse = reverse + str[i];
 }
 
-console.log("Largest number:", largest);
+console.log(reverse);
