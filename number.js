@@ -2365,18 +2365,31 @@ for (let i = 1; i <= 5; i++) {
 // console.log(rev);
 
 //165.palindrome
-let n = 121;
-let temp = n;
-let rev = 0;
+// let n = 121;
+// let temp = n;
+// let rev = 0;
 
-while (n > 0) {
-    let digit = n % 10;
-    rev = rev * 10 + digit;
-    n = Math.floor(n / 10);
+// while (n > 0) {
+//     let digit = n % 10;
+//     rev = rev * 10 + digit;
+//     n = Math.floor(n / 10);
+// }
+
+// if (temp == rev) {
+//     console.log("Palindrome");
+// } else {
+//     console.log("Not Palindrome");
+// }
+
+//166.largest array
+let arr = [10, 25, 5, 40, 15];
+
+let largest = arr[0];
+
+for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > largest) {
+        largest = arr[i];
+    }
 }
 
-if (temp == rev) {
-    console.log("Palindrome");
-} else {
-    console.log("Not Palindrome");
-}
+console.log("Largest number:", largest);
