@@ -2382,17 +2382,17 @@ for (let i = 1; i <= 5; i++) {
 // }
 
 //166.largest array
-// let arr = [10, 25, 5, 40, 15];
+let arr = [10, 25, 5, 40, 15];
 
-// let largest = arr[0];
+let largest = arr[0];
 
-// for (let i = 1; i < arr.length; i++) {
-//     if (arr[i] > largest) {
-//         largest = arr[i];
-//     }
-// }
+for (let i = 1; i < arr.length; i++) {
+    if (arr[i] > largest) {
+        largest = arr[i];
+    }
+}
 
-// console.log("Largest number:", largest)
+console.log("Largest number:", largest)
 
 // //167.revesre a string
 // let str = "hello";
@@ -2405,17 +2405,17 @@ for (let i = 1; i <= 5; i++) {
 // console.log(reverse);
 
 //168.prime or not
-let num = 7;
-let count = 0;
+// let num = 7;
+// let count = 0;
 
-for (let i = 1; i <= num; i++) {
-    if (num % i == 0) {
-        count++;
-    }
-}
+// for (let i = 1; i <= num; i++) {
+//     if (num % i == 0) {
+//         count++;
+//     }
+// }
 
-if (count == 2) {
-    console.log("Prime Number");
-} else {
-    console.log("Not a Prime Number");
-}
+// if (count == 2) {
+//     console.log("Prime Number");
+// } else {
+//     console.log("Not a Prime Number");
+// }
