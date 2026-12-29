@@ -2365,21 +2365,21 @@ for (let i = 1; i <= 5; i++) {
 // console.log(rev);
 
 //165.palindrome
-// let n = 121;
-// let temp = n;
-// let rev = 0;
+let n = 121;
+let temp = n;
+let rev = 0;
 
-// while (n > 0) {
-//     let digit = n % 10;
-//     rev = rev * 10 + digit;
-//     n = Math.floor(n / 10);
-// }
+while (n > 0) {
+    let digit = n % 10;
+    rev = rev * 10 + digit;
+    n = Math.floor(n / 10);
+}
 
-// if (temp == rev) {
-//     console.log("Palindrome");
-// } else {
-//     console.log("Not Palindrome");
-// }
+if (temp == rev) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
 
 //166.largest array
 // let arr = [10, 25, 5, 40, 15];
@@ -2405,17 +2405,15 @@ for (let i = 1; i <= 5; i++) {
 // console.log(reverse);
 
 //168.prime or not
-let num = 7;
-let count = 0;
-
-for (let i = 1; i <= num; i++) {
-    if (num % i == 0) {
-        count++;
-    }
-}
-
-if (count == 2) {
-    console.log("Prime Number");
-} else {
-    console.log("Not a Prime Number");
-}
+// let num = 7;
+// let count = 0;
+// for (let i = 1; i <= num; i++) {
+//     if (num % i == 0) {
+//         count++;
+//     }
+// }
+// if (count == 2) {
+//     console.log("Prime Number");
+// } else {
+//     console.log("Not a Prime Number");
+// }
